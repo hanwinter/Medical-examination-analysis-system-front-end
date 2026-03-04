@@ -28,6 +28,12 @@
           <el-menu-item index="/results">
             <span>历史记录与报告</span>
           </el-menu-item>
+          <el-menu-item index="/rules">
+            <span>单一规则</span>
+          </el-menu-item>
+          <el-menu-item index="/composite-rules">
+            <span>组合规则</span>
+          </el-menu-item>
           <el-menu-item index="/settings">
             <span>用户设置</span>
           </el-menu-item>

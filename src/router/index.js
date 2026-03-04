@@ -5,6 +5,8 @@ import Datasets from '../views/Datasets.vue'
 import Analysis from '../views/Analysis.vue'
 import Results from '../views/Results.vue'
 import Settings from '../views/Settings.vue'
+import SingleRules from '../views/SingleRules.vue'
+import CompositeRules from '../views/CompositeRules.vue'
 
 const routes = [
   {
@@ -30,6 +32,16 @@ const routes = [
     path: '/results',
     name: 'Results',
     component: Results
+  },
+  {
+    path: '/rules',
+    name: 'SingleRules',
+    component: SingleRules
+  },
+  {
+    path: '/composite-rules',
+    name: 'CompositeRules',
+    component: CompositeRules
   },
   {
     path: '/settings',
